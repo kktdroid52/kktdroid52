@@ -88,7 +88,41 @@ An urban air-quality-focused project built for **PromptWars Challenge 06**.
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=kktdroid52&hide_border=true&theme=transparent" alt="GitHub contribution streak">
+
+<!-- Custom Manual Streak Card -->
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+<h1 style="color:#0969ff;">25</h1>
+<b>Current Streak</b>
+<br>
+<sub>Days</sub>
+
+</td>
+<td align="center" width="33%">
+
+<h1 style="color:#0969ff;">42</h1>
+<b>Longest Streak</b>
+<br>
+<sub>Days</sub>
+
+</td>
+<td align="center" width="33%">
+
+<h1 style="color:#0969ff;">242</h1>
+<b>Total Contributions</b>
+<br>
+<sub>Manual display</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+
 
 </div>
 
