@@ -56,6 +56,12 @@ An urban air-quality-focused project built for **PromptWars Challenge 06**.
 
 [![Explore AirWise](https://img.shields.io/badge/Explore%20AirWise-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kktdroid52/AirWise)
 
+### 🛡️ Binary Raiders — AI-Based Intruder Detection
+
+An AI-powered surveillance prototype developed for **DOOMSNIGHT 2026**, featuring YOLO-based person detection, restricted-zone monitoring, loitering detection and automated alerts.
+
+[![Explore Binary Raiders](https://img.shields.io/badge/Explore%20Binary%20Raiders-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kktdroid52/Binary-Raiders-Intruder-Detection)
+
 ## `> achievements`
 
 | Event | Recognition |
@@ -63,7 +69,7 @@ An urban air-quality-focused project built for **PromptWars Challenge 06**.
 | CODE BLITZ 7.0 | 🥇 **1st Place** |
 | FORMA 2.26 · SmartDose — Automatic Medicine Dispenser · Team Tech Titans | 🥈 **1st Runner-Up** |
 | Bug Busters — Code Kolkata · Jadavpur University | ⭐ **Finalist** |
-
+| DOOMSNIGHT 2026 · Binary Raiders | 🤖 **Prototype Developed** |
 ---
 
 ## `> contribution_snake`
