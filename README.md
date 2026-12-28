@@ -94,7 +94,7 @@ An AI-powered surveillance prototype developed for **DOOMSNIGHT 2026**, featurin
 
 <br>
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=%40abhisheknaiidu&theme=shadow-blue&hide_border=true" alt="GitHub Streak" /></a>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=%40abhisheknaiidu&theme=shadow-blue" alt="GitHub Streak" /></a>
 
 </div>
 
