@@ -88,7 +88,7 @@ An urban air-quality-focused project built for **PromptWars Challenge 06**.
 
 <br>
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=%40kktdroid52&theme=shadow-blue&hide_border=true" alt="GitHub Streak" /></a>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=%40fenrir2608&theme=shadow-blue&hide_border=true" alt="GitHub Streak" /></a>
 
 </div>
 
