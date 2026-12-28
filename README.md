@@ -80,10 +80,10 @@ An urban air-quality-focused project built for **PromptWars Challenge 06**.
 <div align="center">
 
 <a href="https://github.com/kktdroid52">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kktdroid52&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=kktdroid52&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats">
 </a>
 <a href="https://github.com/kktdroid52">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kktdroid52&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kktdroid52&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
 </a>
 
 <br>
