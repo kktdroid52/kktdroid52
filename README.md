@@ -69,7 +69,7 @@ An AI-powered surveillance prototype developed for **DOOMSNIGHT 2026**, featurin
 | CODE BLITZ 7.0 | 🥇 **1st Place** |
 | FORMA 2.26 · SmartDose — Automatic Medicine Dispenser · Team Tech Titans | 🥈 **1st Runner-Up** |
 | Bug Busters — Code Kolkata · Jadavpur University | ⭐ **Finalist** |
-| DOOMSNIGHT 2026 · Binary Raiders | 🤖 **Prototype Developed** |
+| DOOMSNIGHT 2026 · Binary Raiders | 🤖 **Finalist(Top 3)** |
 ---
 
 ## `> contribution_snake`
